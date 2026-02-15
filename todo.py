@@ -9,16 +9,16 @@ def show_tasks():
             print(f"task - {tasks[i]}")
 
 def add_task():
-    input = task("please enter a task: ")
+    task = input("please enter a task: ")
     tasks.append(task)
     print(f"this task has been added: '{task}'")
 
 def remove_task():
     show_tasks()
-    num = int(input("Enter the number of the task you want to remove"))
+    num = int(input("Enter the number of the task you want to remove: "))
     if 0 < num <=len(tasks):
-        removed = task.pop(num-1)
-        print(f"Removed '{removed}' from the tode list")
+        removed = tasks.pop(num-1)
+        print(f"Removed '{removed}' from the todo list")
     else:
         print("invalid input, please try again")
 
@@ -37,7 +37,3 @@ while True:
         break
     else:
         print("invalid input, please try again")
-
-
-
-
